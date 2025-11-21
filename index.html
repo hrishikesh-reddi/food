@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Spice Street</h1>
+        <nav>
+            <ul>
+                <li><a href="#appetizers">Appetizers</a></li>
+                <li><a href="#main-courses">Main Courses</a></li>
+                <li><a href="#desserts">Desserts</a></li>
+                <li><a href="#beverages">Beverages</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="preferences">
+            <h2>Your Preferences</h2>
+            <form id="preferences-form">
+                <label for="dietary-restriction">Dietary Restrictions:</label>
+                <select id="dietary-restriction" name="dietary-restriction">
+                    <option value="none">None</option>
+                    <option value="vegetarian">Vegetarian</option>
+                    <option value="vegan">Vegan</option>
+                    <option value="gluten-free">Gluten-Free</option>
+                    <option value="dairy-free">Dairy-Free</option>
+                </select>
+                
+                <button type="submit">Save Preferences</button>
+            </form>
+        </section>
+
+        <section id="menu">
+            <h2>Our Menu</h2>
+            <!-- Popular Picks: Common items from Indian & American chains -->
+            <section id="popular">
+                <h3>Popular Picks</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Description</th>
+                            <th>Price</th>
+                            <th>Favorite</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Classic Cheeseburger</td>
+                            <td>American-style grilled beef patty with cheese, lettuce, and pickles</td>
+                            <td>₹249</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Classic Cheeseburger"></td>
+                        </tr>
+                        <tr>
+                            <td>Crispy Fried Chicken Bucket</td>
+                            <td>Buttermilk-marinated fried chicken — sharable bucket</td>
+                            <td>₹499</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Crispy Fried Chicken Bucket"></td>
+                        </tr>
+                        <tr>
+                            <td>Margherita Pizza Slice</td>
+                            <td>Simple cheese and tomato slice — popular fast-food pizza style</td>
+                            <td>₹199</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Margherita Pizza Slice"></td>
+                        </tr>
+                        <tr>
+                            <td>Paneer Butter Masala Bowl</td>
+                            <td>Creamy paneer curry served with steamed rice — popular in Indian chains</td>
+                            <td>₹289</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Paneer Butter Masala Bowl"></td>
+                        </tr>
+                        <tr>
+                            <td>Aloo Tikki Burger</td>
+                            <td>Spiced potato patty burger — a favourite at Indian fast-food counters</td>
+                            <td>₹149</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Aloo Tikki Burger"></td>
+                        </tr>
+                        <tr>
+                            <td>Masala Dosa</td>
+                            <td>Crisp rice crepe filled with spiced potato — classic South Indian chain favourite</td>
+                            <td>₹179</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Masala Dosa"></td>
+                        </tr>
+                        <tr>
+                            <td>Steamed Momos (6 pcs)</td>
+                            <td>Soft steamed dumplings served with spicy chutney — hugely popular in India</td>
+                            <td>₹129</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Steamed Momos (6 pcs)"></td>
+                        </tr>
+                        <tr>
+                            <td>Chai & Cookie Combo</td>
+                            <td>Hot masala chai with a buttery cookie — perfect quick combo</td>
+                            <td>₹99</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Chai & Cookie Combo"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            
+            <!-- Appetizers Section -->
+            <section id="appetizers">
+                <h3>Appetizers</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Description</th>
+                            <th>Price</th>
+                            <th>Favorite</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Pani Puri Shots</td>
+                            <td>Crisp puris filled with flavored pani and tangy chutneys — modern street-style</td>
+                            <td>₹159</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Pani Puri Shots"></td>
+                        </tr>
+                        <tr>
+                            <td>Paneer Tikka Skewers</td>
+                            <td>Smoky marinated paneer cubes with bell peppers and mint chutney</td>
+                            <td>₹279</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Paneer Tikka Skewers"></td>
+                        </tr>
+                        <tr>
+                            <td>Tandoori Mushroom Crostini</td>
+                            <td>Grilled tandoori mushrooms on toasted brioche with raita drizzle</td>
+                            <td>₹249</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Tandoori Mushroom Crostini"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Main Courses Section -->
+            <section id="main-courses">
+                <h3>Main Courses</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Description</th>
+                            <th>Price</th>
+                            <th>Favorite</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Butter Chicken</td>
+                            <td>Rich tomato-based creamy butter chicken served with coriander and fenugreek</td>
+                            <td>₹359</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Butter Chicken"></td>
+                        </tr>
+                        <tr>
+                            <td>Goan Prawn Curry</td>
+                            <td>Coconut-based prawn curry with kokum and warm spices; served with steamed rice</td>
+                            <td>₹399</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Goan Prawn Curry"></td>
+                        </tr>
+                        <tr>
+                            <td>Hyderabadi Dum Biryani (Chicken)</td>
+                            <td>Fragrant slow-cooked biryani layered with saffron and caramelized onions</td>
+                            <td>₹349</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Hyderabadi Dum Biryani (Chicken)"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Desserts Section -->
+            <section id="desserts">
+                <h3>Desserts</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Description</th>
+                            <th>Price</th>
+                            <th>Favorite</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Gulab Jamun Cheesecake</td>
+                            <td>Fusion dessert combining classic cheesecake with gulab jamun and saffron syrup</td>
+                            <td>₹199</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Gulab Jamun Cheesecake"></td>
+                        </tr>
+                        <tr>
+                            <td>Saffron Kulfi Popsicle</td>
+                            <td>Silky saffron and pistachio kulfi frozen on a stick — modern presentation</td>
+                            <td>₹149</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Saffron Kulfi Popsicle"></td>
+                        </tr>
+                        <tr>
+                            <td>Masala Chai Crème Brûlée</td>
+                            <td>Creamy crème brûlée infused with aromatic masala chai spices</td>
+                            <td>₹179</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Masala Chai Crème Brûlée"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Beverages Section -->
+            <section id="beverages">
+                <h3>Beverages</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Description</th>
+                            <th>Price</th>
+                            <th>Favorite</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Masala Chai</td>
+                            <td>Slow-brewed spiced tea with milk and aromatic masala</td>
+                            <td>₹79</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Masala Chai"></td>
+                        </tr>
+                        <tr>
+                            <td>Mango Lassi</td>
+                            <td>Refreshing yogurt-based mango lassi with a hint of cardamom</td>
+                            <td>₹129</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Mango Lassi"></td>
+                        </tr>
+                        <tr>
+                            <td>Sparkling Nimbu Pani</td>
+                            <td>Lightly sweetened sparkling lemonade with dash of black salt and mint</td>
+                            <td>₹99</td>
+                            <td><input type="checkbox" class="favorite-checkbox" data-item="Sparkling Nimbu Pani"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </section>
+
+        <section id="order-section">
+            <h2>Place Your Order</h2>
+            <form id="order-form">
+                <div class="form-group">
+                    <label for="customer-name">Name:</label>
+                    <input type="text" id="customer-name" name="customer-name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="table-number">Table Number:</label>
+                    <input type="number" id="table-number" name="table-number" min="1" max="50" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="special-requests">Special Requests:</label>
+                    <textarea id="special-requests" name="special-requests" rows="4"></textarea>
+                </div>
+                
+                <button type="submit">Submit Order</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Restaurant Menu System. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
